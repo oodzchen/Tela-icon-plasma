@@ -1,3 +1,6 @@
-<svg width="16" height="16" version="1.1" xmlns="http://www.w3.org/2000/svg">
- <path d="m6 0v1h-2c-0.554 0-1 0.446-1 1v12c0 0.554 0.446 1 1 1h8c0.554 0 1-0.446 1-1v-12c0-0.554-0.446-1-1-1h-2v-1h-4z" fill="#565656"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 22 22">
+ <style id="current-color-scheme" type="text/css">
+  .ColorScheme-Text { color:#565656; }
+ </style>
+ <path class="ColorScheme-Text" fill="currentColor" fill-rule="evenodd" d="M3 5h14a2 2 0 0 1 2 2v1h1a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1h-1v1a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zm0 2v8h14V7zm1 1h12v6H4z"/>
 </svg>
