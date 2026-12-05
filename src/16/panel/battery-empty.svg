@@ -1,1 +1,8 @@
-<svg height="16" width="16" xmlns="http://www.w3.org/2000/svg"><defs><style id="current-color-scheme" type="text/css">.ColorScheme-Text{color:#dfdfdf;}.ColorScheme-Highlight{color:#5294e2;}</style></defs><path d="M6 1.003v1H3v12c0 1 1 1 1 1h8c1 0 1-1 1-1v-12h-3v-1zm1 3h2v4l-.25 2h-1.5l-.25-2zm0 7h2v2H7z" fill="#e74c3c"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <style id="current-color-scheme" type="text/css">
+  .ColorScheme-Text { color:#dfdfdf; }
+  .ColorScheme-NegativeText { color:#f44336; }
+ </style>
+ <path class="ColorScheme-NegativeText" fill="currentColor" fill-rule="evenodd" d="M2 2h11a2 2 0 0 1 2 2v1h1v6h-1v1a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2zM2 4v8h11v-8z"/>
+ <path class="ColorScheme-NegativeText" fill="currentColor" d="M6 4h2v4h-2zM6 10h2v2h-2z"/>
+</svg>

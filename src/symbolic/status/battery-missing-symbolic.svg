@@ -1,4 +1,7 @@
-<svg width="16" height="16" version="1.1" xmlns="http://www.w3.org/2000/svg">
- <path class="warning" d="m8 5c2.6667 0 2.6667 4 0 4v1h-1v-2h1c0.89097 0 1.337-1.0771 0.70707-1.7071s-1.7071-0.1839-1.7071 0.70707h-1c0-1.1046 0.89543-2 2-2zm-1 6h1v1h-1z" fill="#f57900"/>
- <path d="m6 0v1h-2c-0.554 0-1 0.446-1 1v12c0 0.554 0.446 1 1 1h8c0.554 0 1-0.446 1-1v-12c0-0.554-0.446-1-1-1h-2v-1zm-1 3h6v10h-6z" fill="#565656"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 22 22">
+ <style id="current-color-scheme" type="text/css">
+  .ColorScheme-Text { color:#565656; }
+ </style>
+ <path class="ColorScheme-Text" fill="currentColor" fill-rule="evenodd" d="M3 5h14a2 2 0 0 1 2 2v1h2v6h-2v1a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2zM3 7v8h14v-8z"/>
+ <path class="ColorScheme-Text" fill="currentColor" d="M7 10a3 3 0 1 1 4 2.8v.2h-2V11h1a1 1 0 1 0-1-1zm2 4h2v1h-2z"/>
 </svg>
