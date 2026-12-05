@@ -1,7 +1,9 @@
-<svg width="22" height="22" version="1.1" xmlns="http://www.w3.org/2000/svg">
- <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#363636; } </style>
- <path class="ColorScheme-Text" d="m4 3c-0.554 0-1 0.446-1 1v5c0 0.554 0.446 1 1 1h5c0.554 0 1-0.446 1-1v-5c0-0.554-0.446-1-1-1z" fill="currentColor"/>
- <path class="ColorScheme-Text" d="m13 3c-0.554 0-1 0.446-1 1v5c0 0.554 0.446 1 1 1h5c0.554 0 1-0.446 1-1v-5c0-0.554-0.446-1-1-1zm1 2h3v3h-3z" fill="currentColor" opacity=".45"/>
- <path class="ColorScheme-Text" d="m13 12c-0.554 0-1 0.446-1 1v5c0 0.554 0.446 1 1 1h5c0.554 0 1-0.446 1-1v-5c0-0.554-0.446-1-1-1zm1 2h3v3h-3z" fill="currentColor" opacity=".45"/>
- <path class="ColorScheme-Text" d="m4 12c-0.554 0-1 0.446-1 1v5c0 0.554 0.446 1 1 1h5c0.554 0 1-0.446 1-1v-5c0-0.554-0.446-1-1-1zm1 2h3v3h-3z" fill="currentColor" opacity=".45"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#565656; }</style>
+ <g class="ColorScheme-Text" fill="currentColor">
+  <rect x="2" y="2" width="8" height="8" rx="2"/>
+  <path fill-rule="evenodd" d="M14 2H18Q20 2 20 4V8Q20 10 18 10H14Q12 10 12 8V4Q12 2 14 2ZM14 4H18V8H14Z"/>
+  <path fill-rule="evenodd" d="M4 12H8Q10 12 10 14V18Q10 20 8 20H4Q2 20 2 18V14Q2 12 4 12ZM4 14H8V18H4Z"/>
+  <path fill-rule="evenodd" d="M14 12H18Q20 12 20 14V18Q20 20 18 20H14Q12 20 12 18V14Q12 12 14 12ZM14 14H18V18H14Z"/>
+ </g>
 </svg>

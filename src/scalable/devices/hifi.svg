@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg width="64" height="64" version="1.1" xmlns="http://www.w3.org/2000/svg">
+<svg width="64" height="64" version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="-1.8884 -1.8884 67.7767 67.7767">
  <rect x="4" y="30" width="32" height="32" rx="5" ry="5" fill="#cdd5d6" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1333"/>
  <g transform="translate(-24,8)">
   <path d="m56 38a12 11.99 0 1 1-24 0 12 11.99 0 1 1 24 0z" fill="#334d5c" stroke-width=".75"/>

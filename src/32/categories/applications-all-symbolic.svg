@@ -1,11 +1,9 @@
-<svg version="1.1" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#565656; }</style>
- </defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+ <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#565656; }</style>
  <g class="ColorScheme-Text" fill="currentColor">
-  <path d="m7 4c-1.662 0-3 1.338-3 3v5c0 1.662 1.338 3 3 3h5c1.662 0 3-1.338 3-3v-5c0-1.662-1.338-3-3-3h-5zm0 3h5v5h-5v-5z"/>
-  <path d="m20 4c-1.662 0-3 1.338-3 3v5c0 1.662 1.338 3 3 3h5c1.662 0 3-1.338 3-3v-5c0-1.662-1.338-3-3-3zm0 3h5v5h-5z" opacity=".45"/>
-  <path d="m7 17c-1.662 0-3 1.338-3 3v5c0 1.662 1.338 3 3 3h5c1.662 0 3-1.338 3-3v-5c0-1.662-1.338-3-3-3zm0 3h5v5h-5z" opacity=".45"/>
-  <path d="m20 17c-1.662 0-3 1.338-3 3v5c0 1.662 1.338 3 3 3h5c1.662 0 3-1.338 3-3v-5c0-1.662-1.338-3-3-3zm0 3h5v5h-5z" opacity=".45"/>
+  <rect x="2" y="2" width="13" height="13" rx="3"/>
+  <path fill-rule="evenodd" d="M20 2H27Q30 2 30 5V12Q30 15 27 15H20Q17 15 17 12V5Q17 2 20 2ZM20 4.5H27Q27.5 4.5 27.5 5V12Q27.5 12.5 27 12.5H20Q19.5 12.5 19.5 12V5Q19.5 4.5 20 4.5Z"/>
+  <path fill-rule="evenodd" d="M5 17H12Q15 17 15 20V27Q15 30 12 30H5Q2 30 2 27V20Q2 17 5 17ZM5 19.5H12Q12.5 19.5 12.5 20V27Q12.5 27.5 12 27.5H5Q4.5 27.5 4.5 27V20Q4.5 19.5 5 19.5Z"/>
+  <path fill-rule="evenodd" d="M20 17H27Q30 17 30 20V27Q30 30 27 30H20Q17 30 17 27V20Q17 17 20 17ZM20 19.5H27Q27.5 19.5 27.5 20V27Q27.5 27.5 27 27.5H20Q19.5 27.5 19.5 27V20Q19.5 19.5 20 19.5Z"/>
  </g>
 </svg>

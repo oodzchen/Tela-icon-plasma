@@ -217,6 +217,7 @@ install_theme() {
     ln -sr "${STD_THEME_DIR}/32"                                                 "${THEME_DIR}/32"
     ln -sr "${STD_THEME_DIR}/16/actions"                                         "${THEME_DIR}/16/actions"
     ln -sr "${STD_THEME_DIR}/16/apps"                                            "${THEME_DIR}/16/apps"
+    ln -sr "${STD_THEME_DIR}/16/categories"                                      "${THEME_DIR}/16/categories"
     ln -sr "${STD_THEME_DIR}/16/devices"                                         "${THEME_DIR}/16/devices"
     ln -sr "${STD_THEME_DIR}/16/places"                                          "${THEME_DIR}/16/places"
     ln -sr "${STD_THEME_DIR}/16/status"                                          "${THEME_DIR}/16/status"
@@ -227,6 +228,7 @@ install_theme() {
     ln -sr "${STD_THEME_DIR}/22/places"                                          "${THEME_DIR}/22/places"
     ln -sr "${STD_THEME_DIR}/24/actions"                                         "${THEME_DIR}/24/actions"
     ln -sr "${STD_THEME_DIR}/24/animations"                                      "${THEME_DIR}/24/animations"
+    ln -sr "${STD_THEME_DIR}/24/categories"                                      "${THEME_DIR}/24/categories"
     ln -sr "${STD_THEME_DIR}/24/devices"                                         "${THEME_DIR}/24/devices"
     ln -sr "${STD_THEME_DIR}/24/places"                                          "${THEME_DIR}/24/places"
     ln -sr "${STD_THEME_DIR}/symbolic"                                           "${THEME_DIR}/symbolic"
@@ -265,20 +267,22 @@ install_theme() {
     ln -sr "${STD_THEME_DIR}/scalable"                                           "${THEME_DIR}/scalable"
     ln -sr "${STD_THEME_DIR}/32"                                                 "${THEME_DIR}/32"
     ln -sr "${STD_THEME_DIR}/16/apps"                                            "${THEME_DIR}/16/apps"
+    ln -sr "${STD_THEME_DIR}/16/categories"                                      "${THEME_DIR}/16/categories"
     ln -sr "${STD_THEME_DIR}/16/panel"                                           "${THEME_DIR}/16/panel"
     ln -sr "${STD_THEME_DIR}/16/status"                                          "${THEME_DIR}/16/status"
     ln -sr "${STD_THEME_DIR}/22/categories"                                      "${THEME_DIR}/22/categories"
     ln -sr "${STD_THEME_DIR}/22/emblems"                                         "${THEME_DIR}/22/emblems"
     ln -sr "${STD_THEME_DIR}/22/panel"                                           "${THEME_DIR}/22/panel"
     ln -sr "${STD_THEME_DIR}/24/animations"                                      "${THEME_DIR}/24/animations"
+    ln -sr "${STD_THEME_DIR}/24/categories"                                      "${THEME_DIR}/24/categories"
     ln -sr "${STD_THEME_DIR}/24/panel"                                           "${THEME_DIR}/24/panel"
   fi
 
-  ln -sr "${THEME_DIR}/16"                                                       "${THEME_DIR}/16@2x"
-  ln -sr "${THEME_DIR}/22"                                                       "${THEME_DIR}/22@2x"
-  ln -sr "${THEME_DIR}/24"                                                       "${THEME_DIR}/24@2x"
-  ln -sr "${THEME_DIR}/32"                                                       "${THEME_DIR}/32@2x"
-  ln -sr "${THEME_DIR}/scalable"                                                 "${THEME_DIR}/scalable@2x"
+  for scale in 2 3; do
+    for size in 16 22 24 32 scalable; do
+      ln -sr "${THEME_DIR}/${size}" "${THEME_DIR}/${size}@${scale}x"
+    done
+  done
 
   gtk-update-icon-cache "${THEME_DIR}"
 }

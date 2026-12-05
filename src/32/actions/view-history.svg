@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+ <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#565656; }</style>
+ <g class="ColorScheme-Text" fill="currentColor">
+  <path fill-rule="evenodd" d="M16 2a14 14 0 1 1 0 28a14 14 0 1 1 0 -28ZM16 5a11 11 0 1 1 0 22a11 11 0 1 1 0 -22Z"/>
+  <path d="M15 8h2V15.5l6 6-1.4 1.4L15 16.4z"/>
+ </g>
+</svg>
